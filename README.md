@@ -1,27 +1,32 @@
-# Highlight to Notes Converter
+# Highlight Converter
 
-**By Boluwaji Oluwaseyi Adepoju**
+A utility for converting book and article highlights into structured study notes compatible with knowledge graph systems. Accepts Markdown-formatted highlights exported from KOReader or similar e-reader software and produces formatted Markdown notes with YAML frontmatter, course linking, and timestamp preservation.
 
-Convert book/article highlights (from KOReader or any Markdown export) into structured study notes. Part of the COME STUDIARE study system.
+## Rationale
 
-## What It Does
-
-Takes your book highlights and converts them into formatted Markdown notes ready for your knowledge graph. Each highlight becomes a reviewable note with proper frontmatter and course linking.
+Highlighting alone produces an illusion of mastery without contributing to long-term retention. This tool serves as a bridge between the consumption phase (reading) and the production phase (writing notes from memory). Converted highlights should be treated as a review aid, not as final notes — the actual learning occurs during retrieval practice.
 
 ## Usage
 
 ```bash
-./md2org.sh highlights.md                    # Convert to Org-mode format
-./highlight-to-note.sh highlights.md "Course" # Convert to Markdown notes
+# Convert to Org-mode format
+./md2org.sh highlights.md
+
+# Convert to Markdown study notes
+./tools/highlight-to-note.sh highlights.md "Course Name"
 ```
 
-See `example.md` for input format.
+## Input Format
 
-## Part of the COME STUDIARE System
+Markdown files produced by KOReader's export feature. The converter expects a title line, author line, chapter headings, and timestamped highlights.
 
-This tool bridges reading → note-taking → knowledge graph. Highlights are NOT learning — they create an illusion of knowing. You must still write proper notes FROM MEMORY after reviewing converted highlights.
+## Output
 
-See the full system at: https://github.com/boluwajioadepojuworkp/study-notes
+A Markdown file with YAML frontmatter, blockquoted highlights organized by chapter, preserved timestamps, and a reminder to perform retrieval practice on the material.
+
+## Integration
+
+This tool is part of a larger study methodology that combines spaced repetition, retrieval practice, and networked note-taking. See the companion [knowledge graph system](https://github.com/boluwajioadepojuworkp/study-notes) for the complete workflow.
 
 ## License
 
