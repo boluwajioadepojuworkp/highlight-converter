@@ -1,10 +1,10 @@
-# AGENTS.md — Highlight Converter
+# AGENTS.md: Highlight Converter
 
 ## Repository Layout
-- `md2org.sh` — Shell script converting Markdown highlights to Org-mode format.
-- `highlight-to-note.sh` — Shell script converting highlights to Markdown study notes with YAML frontmatter.
-- `example.md` — Sample input file demonstrating expected format.
-- `example.org` — Sample output file showing Org-mode result.
+- `md2org.sh`: Shell script converting Markdown highlights to Org-mode format.
+- `highlight-to-note.sh`: Shell script converting highlights to Markdown study notes with YAML frontmatter.
+- `example.md`: Sample input file demonstrating expected format.
+- `example.org`: Sample output file showing Org-mode result.
 
 ## Building and Testing
 ```bash

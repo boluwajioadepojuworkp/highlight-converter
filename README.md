@@ -4,7 +4,7 @@ A utility for converting book and article highlights into structured study notes
 
 ## Rationale
 
-Highlighting alone produces an illusion of mastery without contributing to long-term retention. This tool serves as a bridge between the consumption phase (reading) and the production phase (writing notes from memory). Converted highlights should be treated as a review aid, not as final notes — the actual learning occurs during retrieval practice.
+Highlighting alone produces an illusion of mastery without contributing to long-term retention. This tool serves as a bridge between the consumption phase (reading) and the production phase (writing notes from memory). Converted highlights should be treated as a review aid, not as final notes: the actual learning occurs during retrieval practice.
 
 ## Usage
 
